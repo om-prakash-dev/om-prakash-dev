@@ -1,24 +1,34 @@
-# 👋 Hello! I'm Omprakash
+🚀 Om Prakash (om-prakash-dev) | T-Shaped Security Engineer
 
-### 💻 Aspiring Cybersecurity Analyst | CSE Student
+👋 Welcome! I am Om Prakash, a Computer Science Engineering (CSE) Diploma student pursuing a career in Application Security (AppSec) and Cloud Security, with a strategic goal of securing a 12+ LPA role at a top-tier tech company.
 
-I'm a dedicated student focused on practical application in the cybersecurity field. This profile is where I build my technical portfolio to demonstrate hands-on skills.
+My approach is to be an Engineer who secures systems, focusing on writing resilient code, automating security controls, and mastering the architecture that underlies modern applications.
 
----
+🧠 Core Competencies & Current Focus (The T-Shape)
 
-### 🚀 What I'm Learning
+Foundation (Broad Base): I leverage my CSE Diploma for deep, low-level understanding of systems. My focus includes Linux, Networking, and Digital Logic. My current deliverables involve deep analysis of OSI/TCP/IP structure, advanced command-line mastery, and system hardening (all documented in om-prakash-dev/tryhackme-writeups).
 
-- 🐍 **Python:** Writing simple network scanners and automation scripts.
-- 🌐 **Networking:** Deep dive into TCP/IP, DNS, and HTTP protocols.
-- 🐧 **Linux:** Command-line mastery for penetration testing (using Kali Linux).
+Engineering (The Stem): My primary focus is on Python & Automation. I write efficient, professional code for security tasks, currently mastering advanced libraries like scapy (for packet manipulation) and requests (for complex API interaction).
 
-### 🛠 Key Tools & Technologies
+Specialization (The Goal): I am building expertise in Application & Cloud Security (AppSec/DevSecOps). My projects involve hands-on defense against OWASP Top 10 vulnerabilities (via PortSwigger Labs) and learning to integrate security testing into CI/CD pipelines.
 
-- **Vulnerability Scanning:** Nmap
-- **Packet Analysis:** Wireshark
-- **OS:** Kali Linux, Windows
-- **Platforms:** TryHackMe, Hack The Box
+🛠️ Key Tools & Technologies
 
-### 🔗 Connect With Me
+Engineering Languages: Python (Primary), Bash, JavaScript (Web).
 
-*My LinkedIn profile is coming soon!*
+Security Tools: Burp Suite (Advanced usage for testing), Nmap (NSE Scripting), Wireshark, Docker.
+
+Platforms: Google Cloud Platform (GCP - Fundamentals), TryHackMe, PortSwigger Web Security Academy.
+
+📈 Portfolio & Evidence of Work
+
+All completed labs, projects, and security research are documented in the following repositories:
+
+[om-prakash-dev/tryhackme-writeups]: Detailed, professional write-ups of completed security labs, focusing on the root cause and mitigation, not just the answers.
+
+[om-prakash-dev/python-security-scripts] (Repository coming soon): Repository dedicated to custom automation scripts and defensive tools written in Python.
+
+🔗 Connect With Me
+
+LinkedIn profile is coming soon!
+
